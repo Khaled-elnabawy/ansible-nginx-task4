@@ -1,0 +1,17 @@
+# Keys and credentials - NEVER commit
+*.pem
+*.key
+*_key
+*_key.pub
+id_rsa*
+id_ed25519*
+.env
+*.vault_pass
+vault_pass*
+secrets.yml
+
+# Ansible / editor noise
+*.retry
+.vscode/
+.idea/
+__pycache__/

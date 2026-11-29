@@ -1,0 +1,27 @@
+
+PLAY [Configure web servers] ***************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [agent1]
+ok: [agent2]
+
+TASK [nginx : Install nginx] ***************************************************
+ok: [agent2]
+ok: [agent1]
+
+TASK [nginx : Deploy nginx configuration] **************************************
+ok: [agent1]
+ok: [agent2]
+
+TASK [nginx : Deploy index page] ***********************************************
+ok: [agent2]
+changed: [agent1]
+
+TASK [nginx : Ensure nginx is enabled and running] *****************************
+ok: [agent2]
+changed: [agent1]
+
+PLAY RECAP *********************************************************************
+agent1                     : ok=5    changed=2    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+agent2                     : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

@@ -1,0 +1,5 @@
+---
+
+nginx_port: 80
+nginx_server_name: "_"
+site_message: "Hello from nginx"
