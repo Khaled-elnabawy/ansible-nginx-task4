@@ -1,6 +1,6 @@
-# Task 4: Repeatable Server Configuration with Ansible
+# Repeatable Server Configuration with Ansible
 
-Installs and configures nginx on two EC2 hosts (Amazon Linux) using one role.
+Installs and configures nginx on two EC2 hosts (Amazon Linux) using one Ansible role.
 
 ## Structure
 - `hosts` - inventory (group `webservers`, per-host `site_message`)
@@ -31,6 +31,3 @@ project (`~/.ssh`), and `.gitignore` blocks keys. `host_key_checking`
 is disabled for this disposable lab only; enable it in production.
 The inventory is static: public IPs change after EC2 stop/start and
 must be updated manually.
-
-## Bonus
-The same role runs on agent2 with a different `site_message`.
